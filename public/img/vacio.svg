@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" role="img" aria-label="Cesto vacío">
+  <ellipse cx="80" cy="108" rx="56" ry="7" fill="#d4eff6"/>
+  <path d="M34 40 h92 l-10 66 h-72 Z" fill="#e6f4f8"/>
+  <path d="M42 56 h76 M40 72 h80 M44 88 h72" stroke="#bfe3ec" stroke-width="3"/>
+  <rect x="28" y="32" width="104" height="12" rx="6" fill="#bfe3ec"/>
+  <circle cx="58" cy="18" r="8" fill="none" stroke="#2ec4d6" stroke-width="2"/>
+  <circle cx="80" cy="10" r="5" fill="none" stroke="#2ec4d6" stroke-width="2"/>
+  <circle cx="100" cy="20" r="6" fill="none" stroke="#2ec4d6" stroke-width="2"/>
+</svg>

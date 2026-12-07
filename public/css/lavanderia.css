@@ -1,0 +1,281 @@
+/* ==========================================================
+   Lavandería Pro - tema visual
+   Colores: azul agua (primario), turquesa (acento), azul marino (menú)
+   ========================================================== */
+
+:root {
+    --lp-primario: #0b7fab;
+    --lp-primario-oscuro: #08658a;
+    --lp-acento: #2ec4d6;
+    --lp-marino: #0a2e4d;
+    --lp-marino-2: #0f3d63;
+    --lp-fondo: #f2f8fb;
+    --lp-suave: #e3f6fa;
+    --lp-borde: #d7e9ef;
+    --lp-texto: #10263a;
+    --lp-texto-2: #4f6475;
+
+    /* Bootstrap usa estas variables: así los botones, enlaces y fondos toman la marca */
+    --bs-primary: #0b7fab;
+    --bs-primary-rgb: 11, 127, 171;
+    --bs-link-color: #0b7fab;
+    --bs-link-color-rgb: 11, 127, 171;
+    --bs-link-hover-color: #08658a;
+    --bs-link-hover-color-rgb: 8, 101, 138;
+    --bs-body-color: #10263a;
+    --bs-body-bg: #f2f8fb;
+    --bs-border-radius: .6rem;
+    --bs-border-radius-lg: .9rem;
+}
+
+body {
+    background-color: var(--lp-fondo);
+    /* Burbujas muy suaves de fondo */
+    background-image:
+        radial-gradient(circle at 92% 8%, rgba(46, 196, 214, .10) 0 90px, transparent 91px),
+        radial-gradient(circle at 85% 22%, rgba(46, 196, 214, .07) 0 36px, transparent 37px),
+        radial-gradient(circle at 4% 96%, rgba(11, 127, 171, .06) 0 120px, transparent 121px);
+    background-attachment: fixed;
+    color: var(--lp-texto);
+}
+
+/* ---------- Botones ---------- */
+.btn-primary {
+    --bs-btn-bg: var(--lp-primario);
+    --bs-btn-border-color: var(--lp-primario);
+    --bs-btn-hover-bg: var(--lp-primario-oscuro);
+    --bs-btn-hover-border-color: var(--lp-primario-oscuro);
+    --bs-btn-active-bg: var(--lp-primario-oscuro);
+    --bs-btn-active-border-color: var(--lp-primario-oscuro);
+    --bs-btn-disabled-bg: var(--lp-primario);
+    --bs-btn-disabled-border-color: var(--lp-primario);
+}
+.btn-outline-primary {
+    --bs-btn-color: var(--lp-primario);
+    --bs-btn-border-color: var(--lp-primario);
+    --bs-btn-hover-bg: var(--lp-primario);
+    --bs-btn-hover-border-color: var(--lp-primario);
+    --bs-btn-active-bg: var(--lp-primario);
+    --bs-btn-active-border-color: var(--lp-primario);
+}
+.btn-success {
+    --bs-btn-bg: #12a37a;
+    --bs-btn-border-color: #12a37a;
+    --bs-btn-hover-bg: #0e8a67;
+    --bs-btn-hover-border-color: #0e8a67;
+}
+.btn { border-radius: .6rem; font-weight: 500; }
+
+.text-primary { color: var(--lp-primario) !important; }
+.bg-primary { background-color: var(--lp-primario) !important; }
+
+/* ---------- Formularios ---------- */
+.form-control, .form-select { border-color: var(--lp-borde); border-radius: .6rem; }
+.form-control:focus, .form-select:focus, .form-check-input:focus {
+    border-color: var(--lp-acento);
+    box-shadow: 0 0 0 .2rem rgba(46, 196, 214, .25);
+}
+.form-check-input:checked { background-color: var(--lp-primario); border-color: var(--lp-primario); }
+.form-label { font-weight: 500; color: var(--lp-texto-2); }
+
+/* ---------- Tarjetas ---------- */
+.card {
+    border: 1px solid var(--lp-borde);
+    border-radius: 1rem;
+    box-shadow: 0 4px 18px rgba(10, 46, 77, .06) !important;
+    overflow: hidden;
+}
+.card-header {
+    border-bottom: 1px solid var(--lp-borde);
+    font-weight: 600;
+    padding: .9rem 1.25rem;
+}
+.card-header.bg-primary {
+    background: linear-gradient(120deg, var(--lp-primario), var(--lp-acento)) !important;
+    border-bottom: 0;
+}
+.card-header.bg-dark {
+    background: var(--lp-marino) !important;
+    border-bottom: 0;
+}
+
+/* ---------- Tablas ---------- */
+.table { --bs-table-striped-bg: rgba(46, 196, 214, .05); }
+.table > thead.table-primary > tr > th,
+.table > thead.table-dark > tr > th {
+    --bs-table-bg: var(--lp-suave);
+    --bs-table-color: var(--lp-marino);
+    background-color: var(--lp-suave);
+    color: var(--lp-marino);
+    font-weight: 600;
+    font-size: .85rem;
+    text-transform: uppercase;
+    letter-spacing: .03em;
+    border-color: var(--lp-borde);
+}
+.table-bordered > :not(caption) > * > * { border-color: var(--lp-borde); }
+
+/* ---------- Etiquetas de estado ---------- */
+.badge { font-weight: 600; padding: .4em .65em; border-radius: 2rem; }
+.text-bg-info { background-color: #d2f3f8 !important; color: #075e70 !important; }
+.text-bg-secondary { background-color: #e5ebf0 !important; color: #3d4f5e !important; }
+.text-bg-warning { background-color: #ffe9b3 !important; color: #7a5300 !important; }
+.text-bg-success { background-color: #cdf2e4 !important; color: #0b6b4f !important; }
+.text-bg-danger { background-color: #fde0e0 !important; color: #a12626 !important; }
+
+/* ---------- Alertas ---------- */
+.alert { border: 0; border-radius: .9rem; box-shadow: 0 4px 14px rgba(10, 46, 77, .06); }
+.alert-success { background: #dff6ee; color: #0b6b4f; }
+.alert-danger { background: #fde6e6; color: #a12626; }
+
+/* ==========================================================
+   Estructura: menú lateral + contenido
+   ========================================================== */
+.lp-app { display: flex; min-height: 100vh; }
+
+.lp-lateral {
+    width: 250px;
+    background: linear-gradient(180deg, var(--lp-marino) 0%, var(--lp-marino-2) 100%);
+    color: #cfe3ee;
+    overflow: hidden;
+}
+/* En pantallas grandes el menú queda fijo a la izquierda; en celular Bootstrap lo maneja como panel deslizable */
+@media (min-width: 992px) {
+    .lp-lateral { position: sticky; top: 0; height: 100vh; flex-shrink: 0; }
+}
+@media (max-width: 991.98px) {
+    .lp-lateral { --bs-offcanvas-width: 270px; --bs-offcanvas-bg: transparent; }
+}
+/* Burbujas decorativas en el menú */
+.lp-lateral::after {
+    content: "";
+    position: absolute;
+    inset: auto -40px -40px auto;
+    width: 220px;
+    height: 220px;
+    background:
+        radial-gradient(circle at 30% 30%, rgba(46, 196, 214, .25) 0 40px, transparent 41px),
+        radial-gradient(circle at 70% 60%, rgba(46, 196, 214, .15) 0 60px, transparent 61px),
+        radial-gradient(circle at 20% 80%, rgba(255, 255, 255, .08) 0 20px, transparent 21px);
+    pointer-events: none;
+}
+.lp-lateral .offcanvas-body { display: flex; flex-direction: column; padding: 1.25rem 1rem; height: 100%; }
+
+.lp-marca { display: flex; align-items: center; gap: .75rem; color: #fff; text-decoration: none; margin-bottom: 2rem; padding: 0 .5rem; }
+.lp-marca img { width: 44px; height: 44px; }
+.lp-marca strong { display: block; font-size: 1.15rem; line-height: 1.1; }
+.lp-marca small { color: var(--lp-acento); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; }
+
+.lp-seccion { font-size: .7rem; text-transform: uppercase; letter-spacing: .1em; color: #7fa3bb; margin: 1rem .75rem .5rem; }
+
+.lp-menu .nav-link {
+    color: #cfe3ee;
+    border-radius: .7rem;
+    padding: .65rem .85rem;
+    margin-bottom: .25rem;
+    display: flex;
+    align-items: center;
+    gap: .75rem;
+    font-weight: 500;
+    transition: background .15s, color .15s;
+}
+.lp-menu .nav-link i { font-size: 1.15rem; }
+.lp-menu .nav-link:hover { background: rgba(255, 255, 255, .08); color: #fff; }
+.lp-menu .nav-link.active {
+    background: linear-gradient(120deg, var(--lp-primario), var(--lp-acento));
+    color: #fff;
+    box-shadow: 0 6px 16px rgba(46, 196, 214, .3);
+}
+
+.lp-usuario {
+    margin-top: auto;
+    position: relative;
+    z-index: 1;
+    background: rgba(255, 255, 255, .07);
+    border-radius: .9rem;
+    padding: .75rem;
+}
+.lp-avatar {
+    width: 38px; height: 38px; border-radius: 50%;
+    background: linear-gradient(135deg, var(--lp-acento), var(--lp-primario));
+    color: #fff; font-weight: 700;
+    display: inline-flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+}
+
+.lp-contenido { flex: 1; min-width: 0; }
+
+.lp-barra {
+    background: rgba(255, 255, 255, .85);
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid var(--lp-borde);
+    padding: .75rem 1.5rem;
+    padding-top: calc(.75rem + env(safe-area-inset-top, 0px));
+    position: sticky;
+    top: 0;
+    z-index: 1020;
+}
+
+.lp-pagina { padding: 1.5rem; max-width: 1400px; }
+@media (max-width: 575.98px) { .lp-pagina { padding: 1rem; } }
+
+/* ---------- Encabezado de cada página ---------- */
+.lp-encabezado {
+    position: relative;
+    overflow: hidden;
+    border-radius: 1.25rem;
+    background: linear-gradient(120deg, var(--lp-marino) 0%, var(--lp-primario) 60%, var(--lp-acento) 100%);
+    color: #fff;
+    padding: 1.5rem 1.75rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 10px 30px rgba(11, 127, 171, .25);
+}
+.lp-encabezado::before, .lp-encabezado::after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    border: 2px solid rgba(255, 255, 255, .25);
+    pointer-events: none;
+}
+.lp-encabezado::before { width: 160px; height: 160px; right: -30px; top: -60px; background: rgba(255, 255, 255, .08); }
+.lp-encabezado::after { width: 70px; height: 70px; right: 150px; bottom: -30px; }
+.lp-encabezado h1 { font-size: 1.6rem; font-weight: 700; margin: 0; color: #fff; }
+.lp-encabezado p { margin: .25rem 0 0; color: rgba(255, 255, 255, .85); }
+.lp-encabezado-icono {
+    width: 56px; height: 56px; border-radius: 1rem;
+    background: rgba(255, 255, 255, .18);
+    display: inline-flex; align-items: center; justify-content: center;
+    font-size: 1.7rem; flex-shrink: 0;
+}
+.lp-encabezado .btn-light { color: var(--lp-marino); font-weight: 600; }
+.lp-encabezado .btn-outline-light:hover { color: var(--lp-marino); }
+.lp-encabezado > * { position: relative; z-index: 1; }
+
+/* ---------- Estado vacío ---------- */
+.lp-vacio { text-align: center; padding: 1.5rem 1rem; color: var(--lp-texto-2); }
+.lp-vacio img { width: 120px; margin-bottom: .5rem; }
+
+/* ---------- Pantalla de inicio de sesión ---------- */
+.lp-login { min-height: 100vh; display: flex; }
+.lp-login-arte {
+    flex: 1.1;
+    background: linear-gradient(140deg, var(--lp-marino) 0%, var(--lp-primario) 55%, var(--lp-acento) 100%);
+    color: #fff;
+    display: flex; flex-direction: column; justify-content: center; align-items: center;
+    padding: 3rem; text-align: center;
+    position: relative; overflow: hidden;
+}
+.lp-login-arte img { width: min(440px, 90%); }
+.lp-login-arte h2 { font-weight: 700; margin-top: 1.5rem; }
+.lp-login-arte p { color: rgba(255, 255, 255, .85); max-width: 380px; }
+.lp-login-form { flex: 1; display: flex; align-items: center; justify-content: center; padding: 2rem 1rem; }
+.lp-login-form .card { width: 100%; max-width: 400px; }
+@media (max-width: 991.98px) { .lp-login-arte { display: none; } }
+
+/* ---------- Impresión ---------- */
+@media print {
+    .no-imprimir, .lp-lateral, .lp-barra { display: none !important; }
+    body { background: #fff !important; }
+    .lp-pagina { padding: 0; }
+    .card { box-shadow: none !important; }
+}
